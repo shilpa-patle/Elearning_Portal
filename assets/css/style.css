@@ -1,0 +1,16 @@
+html, body { height: 100%; }
+body { display:flex; flex-direction:column; background: #f8fafc; }
+.navbar .btn { border-radius: 999px; }
+.hero-section {
+  min-height: 70vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex; align-items: center;
+}
+.page-hero {
+  min-height: 40vh;
+  background: linear-gradient(135deg, #0ea5e9, #2563eb);
+  display: flex; align-items: center;
+}
+.card { transition: transform .2s ease, box-shadow .2s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(0,0,0,.08); }
+footer { margin-top: auto; }
